@@ -55,7 +55,7 @@ Polarizations: 2 orthogonal (x, y)
 Key Features
 BEM-Optimized Surface Discretization: Preserves vertex coordinates, face normals, and surface charge distributions—enabling physics-informed neural networks that leverage the underlying computational physics.
 
-Computed Parameters: 30 plasmonic parameters extracted per simulation including peak wavelength, quality factor, scattering efficiency, polarization anisotropy, and spectral moments.
+Computed Parameters: 30 plasmonic parameters extracted per simulation, including peak wavelength, quality factor, scattering efficiency, polarization anisotropy, and spectral moments.
 
 Surface Charge Data: Full wavelength-dependent surface charge distributions enabling hotspot analysis and near-field enhancement studies.
 
@@ -65,3 +65,4 @@ File Size
 Size: ~1.7 GB (actual size will be displayed when you check the file)
 
 Format: HDF5 (hierarchical data format) for efficient random access
+For Download data file (piml_master_complete_with_params.h5, 1.7 GB): https://zenodo.org/api/records/18785910/draft/files/piml_master_complete_with_params.h5/content
